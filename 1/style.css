@@ -1,0 +1,29 @@
+@media (min-width: 0px) and (max-width: 800px) {
+p {
+	font-size: 20px;
+}
+}
+
+@media (min-width: 800px) {
+#elem {
+    font-size: 30px;
+}    
+}
+
+@media (min-width: 0px) and (max-width: 500px) {
+#elem1 {
+    font-size: 15px;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 900px) {
+    #elem2 {
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 900px) {
+    #elem3 {
+        font-size: 30px;
+    }
+}
